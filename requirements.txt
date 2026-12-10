@@ -1,0 +1,8 @@
+streamlit
+joblib
+pandas
+pypdf
+pytesseract
+pdf2image
+scikit-learn
+reportlab
